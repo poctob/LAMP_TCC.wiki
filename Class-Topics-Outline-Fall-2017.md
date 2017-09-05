@@ -98,17 +98,17 @@ Overview
 * Styling the form
 * Bootstrap
 # AJAX
-Overview
-Async form processing
-JavaScript Frameworks
-Node.js / NPM
-JQuery
-Bootstrap
-React
-Angular
-PHP Frameworks
-Overview
-Composer
-Laravel
+* Overview
+* Async form processing
+# JavaScript Frameworks
+* Node.js / NPM
+* JQuery
+* Bootstrap
+* React
+* Angular
+# PHP Frameworks
+* Overview
+* Composer
+* Laravel
 
 
