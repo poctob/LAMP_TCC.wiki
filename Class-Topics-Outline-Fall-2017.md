@@ -11,7 +11,7 @@
 * * Web Servers
 * * HTML
 * * JavaScript
-* # Lamp Overview
+# Lamp Overview
 * Operating Systems
 * * Windows
 * * Mac
@@ -21,19 +21,17 @@
 * * Nginx
 * * Apache
 * * Development
-* Database Server
-
-s
+* Database Servers
 * * H2 / SQLite
 * * MSSQL / Oracle
 * * MySQL
-* Server Side Languages
+# Server Side Languages
 * * Perl
 * * ASP / ASP.Net
 * * Java (not to be confused with JavaScript)
 * * PHP
 # Linux
-Overview
+* Overview
 * CLI
 * Common commands
 * File structure
