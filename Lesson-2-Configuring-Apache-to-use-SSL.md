@@ -27,7 +27,7 @@ SSLOpenSSLConfCmd DHParameters "/etc/ssl/certs/dhparam.pem"
 
 5. Back up the config file 
 `sudo cp /etc/apache2/sites-available/default-ssl.conf /etc/apache2/sites-available/default-ssl.conf.bak`
-6. Edit the config file `sudo nano /etc/apache2/sites-available/default-ssl.conf`
+6. Edit the config file `sudo gedit /etc/apache2/sites-available/default-ssl.conf`
 7. Add these lines to the top after the VirtualHost tag and edit them to match your certificate parameters: 
 ``` 
 ServerAdmin your_email@example.com
