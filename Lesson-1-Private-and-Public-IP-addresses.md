@@ -1,0 +1,1 @@
+![](https://github.com/poctob/LAMP_TCC/blob/master/Private%20and%20Public%20IP%20addressing.png)
