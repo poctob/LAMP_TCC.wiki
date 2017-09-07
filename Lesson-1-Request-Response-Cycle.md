@@ -1,0 +1,1 @@
+![](https://github.com/poctob/LAMP_TCC/blob/master/Request-Response%20cycle.png)
