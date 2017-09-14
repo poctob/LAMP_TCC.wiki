@@ -7,4 +7,4 @@
 `Include /etc/phpmyadmin/apache.conf`
 7. Restart Apache web server.
 8. Navigate to http://localhost/phpmyadmin
-9. Download https://dev.mysql.com/downloads/workbench/
+9. Download MySQL workbench for appropriate OS https://dev.mysql.com/downloads/workbench/
