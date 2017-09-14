@@ -7,7 +7,7 @@
 4. Edit the file and add the following code:
 ```
 <?
-php phpinfo(); 
+phpinfo(); 
 ?>
 ```
 5. In your browser, navigate to http://localhost/php_test.php
