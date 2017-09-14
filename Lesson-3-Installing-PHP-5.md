@@ -6,7 +6,7 @@
 3. Create new file in your web server root and name it `php_test.php`
 4. Edit the file and add the following code:
 ```
-<?
+<?php
 phpinfo(); 
 ?>
 ```
