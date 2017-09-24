@@ -31,4 +31,4 @@ In this exercise you will implement two function:
 * addFood
 
 Take into consideration that your program is scoped to a request, i.e. program state is not saved locally.
-How can you implement these functions knowing that they will not have access to the state?
+How can you implement these functions knowing that they will not have access to the state of the food dispencer?
