@@ -1,4 +1,4 @@
-##Review
+## Review
 
 1. How do you declare local variables in PHP?
 2. How do you declare global variables in PHP?
@@ -21,7 +21,7 @@
 19. What operation can be used to traverse an array in PHP?
 20. What command can be used to print out content of an array?
 
-##Exercise
+## Exercise
 
 You will be writing a software for an automatic cat feeder. The software will keep track of an amount of cat food it has. It will keep track of the dispensed food and added food. It will have an option to set portion size and dispensing schedule.
 
