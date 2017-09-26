@@ -5,8 +5,8 @@
 3. How do you access global variables in PHP?
 4. How do you declare constants in PHP?
 5. What is the purpose of static variable inside a function?
-6. What are the variable naming rules on PHP?
-7. What are four stands arithmetic operators on PHP?
+6. What are the variable naming rules in PHP?
+7. What are four standard arithmetic operators in PHP?
 8. What does % (modulus) operator do?
 9. What are four binary logic (Boolean) operators in PHP?
 10. Explain the difference between pre-increment and post-increment operators.
