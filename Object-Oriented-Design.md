@@ -12,7 +12,9 @@
 ## Classes
 Class is a programmer-defined data type, which includes local methods and local variables.
 Class is a collection of objects. Object has properties and behavior.
-`<?php
+
+```
+<?php
 //class definition
 class Dog {
     private $name;
@@ -23,7 +25,8 @@ class Dog {
 //class object instantiation
 $dog = new Dog();
 echo $dog->getName();
- ?>` 
+ ?>
+```
 
 * Single resposibility
 * Open closed
