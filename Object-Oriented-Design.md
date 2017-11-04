@@ -109,12 +109,100 @@ echo $dog->play('ball');
 * Encapsulation and Information Hiding
 [https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 
+```
+<?php
+class Dog {
+
+    private $name; //name is hidden and is only accessible from a public function.
+
+    public function setName($name) {
+       $this->name = $name;
+    }
+    public function readNameTag() {
+      return 'Hello, my name is ' . $this->name;
+    }
+
+}
+
+$dog = new Dog();
+$dog->setName('Fido');
+echo $dog->readNameTag();
+ ?>
+```
+
 ## Inheritance
 
 * Liskov Substitution
 Every subclass/derived class can be substituted for their base/parent class.
 
+```
+<?php
+
+class Dog {
+    private $name; 
+    public function setName($name) {
+       $this->name = $name;
+    }
+    public function readNameTag() {
+      return 'Hello, my name is ' . $this->name;
+    }
+
+}
+
+class LazyDog extends Dog {
+
+}
+
+$dog = new Dog();
+$dog->setName('Fido');
+echo $dog->readNameTag();
+
+$dog = new LazyDog();
+$dog->setName('Fido'); //parent method is called
+echo $dog->readNameTag();
+ ?>
+```
+
 * Single Level and Multilevel Inheritance
+```
+<?php
+class Animal {
+    private $type;
+
+    public function setType($type) {
+       $this->type = $type;
+    }
+
+    public function getType() {
+        return $this->type;
+    }
+}
+
+//Single level
+class Dog extends Animal{
+
+    public function play($toy) {
+       echo 'Woof, woof';
+    }
+}
+
+//Multi level
+class LazyDog extends Dog {
+
+    public function play($toy) {
+       echo '...';
+       $this->sleep(10);
+    }
+
+    public function sleep($howLong) {
+       echo 'Zzzzz';
+    }
+}
+
+$dog = new LazyDog();
+echo $dog->getType();
+ ?>
+```
 
 * Trait Classes and Multiple Inheritance
 [http://php.net/manual/en/language.oop5.traits.php](http://php.net/manual/en/language.oop5.traits.php)
