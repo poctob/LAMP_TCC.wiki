@@ -76,9 +76,35 @@ echo $dog->addFood(10);
  ?>
 ```
 
-
 * Open Closed
 Classes should be open for extension, but closed for modification.
+
+```
+<?php
+
+class Dog {
+
+    public function play($toy) {
+       echo 'Woof, woof';
+    }
+}
+
+class LazyDog extends Dog {
+
+    public function play($toy) {
+       echo '...';
+       $this->sleep(10);
+    }
+
+    public function sleep($howLong) {
+       echo 'Zzzzz';
+    }
+}
+
+$dog = new LazyDog();
+echo $dog->play('ball');
+ ?>
+```
 
 * Encapsulation and Information Hiding
 [https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
@@ -91,6 +117,7 @@ Every subclass/derived class can be substituted for their base/parent class.
 * Single Level and Multilevel Inheritance
 
 * Trait Classes and Multiple Inheritance
+[http://php.net/manual/en/language.oop5.traits.php](http://php.net/manual/en/language.oop5.traits.php)
 
 ## Interfaces
 * Interface segregation
