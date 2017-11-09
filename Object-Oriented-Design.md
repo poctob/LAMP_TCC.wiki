@@ -31,6 +31,7 @@ echo $dog->getName();
 ```
 
 * Single Responsibility
+
 A class should have one and only one reason to change, meaning that a class should have only one job.
 Example 1:
 ```
@@ -77,6 +78,7 @@ echo $dog->addFood(10);
 ```
 
 * Open Closed
+
 Classes should be open for extension, but closed for modification.
 
 ```
@@ -107,6 +109,7 @@ echo $dog->play('ball');
 ```
 
 * Encapsulation and Information Hiding
+
 [https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)](https://en.wikipedia.org/wiki/Encapsulation_(computer_programming))
 
 ```
@@ -133,6 +136,7 @@ echo $dog->readNameTag();
 ## Inheritance
 
 * Liskov Substitution
+
 Every subclass/derived class can be substituted for their base/parent class.
 
 ```
@@ -205,14 +209,17 @@ echo $dog->getType();
 ```
 
 * Trait Classes and Multiple Inheritance
+
 [http://php.net/manual/en/language.oop5.traits.php](http://php.net/manual/en/language.oop5.traits.php)
 
 ## Interfaces
 * Interface segregation
+
 A client should never be forced to implement an interface that it doesn't use or clients shouldn't be forced to depend on methods they do not use.
 
 [http://php.net/manual/en/language.oop5.interfaces.php](http://php.net/manual/en/language.oop5.interfaces.php)
 
 ## Abstract Classes
 * Dependency inversion
+
 Entities must depend on abstractions not on concretions. It states that the high level module must not depend on the low level module, but they should depend on abstractions.
