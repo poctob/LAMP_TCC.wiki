@@ -211,6 +211,8 @@ echo $dog->getType();
 * Interface segregation
 A client should never be forced to implement an interface that it doesn't use or clients shouldn't be forced to depend on methods they do not use.
 
+[http://php.net/manual/en/language.oop5.interfaces.php](http://php.net/manual/en/language.oop5.interfaces.php)
+
 ## Abstract Classes
 * Dependency inversion
 Entities must depend on abstractions not on concretions. It states that the high level module must not depend on the low level module, but they should depend on abstractions.
